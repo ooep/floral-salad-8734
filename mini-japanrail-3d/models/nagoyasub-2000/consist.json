@@ -2,33 +2,27 @@
   "cars": [
     {
       "model": "car1.glb",
-      "length_m": 15.58,
-      "file": "car1.glb"
+      "length_m": 15.58
     },
     {
       "model": "car2.glb",
-      "length_m": 15.58,
-      "file": "car2.glb"
+      "length_m": 15.58
     },
     {
       "model": "car3.glb",
-      "length_m": 15.58,
-      "file": "car3.glb"
+      "length_m": 15.58
     },
     {
       "model": "car4.glb",
-      "length_m": 15.58,
-      "file": "car4.glb"
+      "length_m": 15.58
     },
     {
       "model": "car5.glb",
-      "length_m": 15.58,
-      "file": "car5.glb"
+      "length_m": 15.58
     },
     {
       "model": "car6.glb",
-      "length_m": 15.58,
-      "file": "car6.glb"
+      "length_m": 15.58
     }
   ],
   "car_length_m": 15.58,

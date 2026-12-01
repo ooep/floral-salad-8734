@@ -1,25 +1,49 @@
 {
   "name": "つくばエクスプレス TX-2000系",
   "car_length_m": 20.8,
-  "middle_car_length_m": 20.0,
+  "middle_car_length_m": 20,
   "cars": [
     {
-      "model": "car1.glb"
+      "model": "car1.glb",
+      "couple": [
+        0.05,
+        20.85
+      ]
     },
     {
-      "model": "car2.glb"
+      "model": "car2.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
     },
     {
-      "model": "car3.glb"
+      "model": "car3.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
     },
     {
-      "model": "car4.glb"
+      "model": "car4.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
     },
     {
-      "model": "car5.glb"
+      "model": "car5.glb",
+      "couple": [
+        0.05,
+        20.2549
+      ]
     },
     {
-      "model": "car6.glb"
+      "model": "car6.glb",
+      "couple": [
+        0.05,
+        21.0567
+      ]
     }
   ]
 }

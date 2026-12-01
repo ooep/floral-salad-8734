@@ -2,11 +2,9 @@
   "cars": [
     {
       "length_m": 11.0,
-      "file": "car1.glb"
+      "model": "car1.glb"
     }
   ],
-  "car_length_m": [
-    11.0
-  ],
+  "car_length_m": 11.0,
   "gap_m": 0.3
 }

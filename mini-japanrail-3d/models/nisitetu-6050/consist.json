@@ -1,10 +1,6 @@
 {
   "name": "西鉄6050形",
-  "car_length_m": [
-    19.0,
-    19.0,
-    19.0
-  ],
+  "car_length_m": 19.0,
   "cars": [
     {
       "model": "car1.glb"

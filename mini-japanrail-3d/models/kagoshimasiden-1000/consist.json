@@ -1,0 +1,10 @@
+{
+ "name": "鹿児島市交通局 1000形 1011「ユートラム」",
+ "car_length_m": 14.0,
+ "middle_car_length_m": 14.0,
+ "cars": [
+  {
+   "model": "car1.glb"
+  }
+ ]
+}

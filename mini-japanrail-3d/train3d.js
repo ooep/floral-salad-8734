@@ -409,7 +409,7 @@ function consistMeta(path) {
   const p = fetch(assetUrl(base + 'consist.json')).then(r => r.ok ? r.json() : null).then(jj => {
     if (!jj) return null;
     const n = (jj.cars || []).length || 1;
-    const lenOf = i => (i === 0 || i === n - 1) ? (jj.car_length_m || 20) : (jj.middle_car_length_m || jj.car_length_m || 20);
+    const lenOf = i => (typeof (jj.cars[i] || {}).length === 'number' ? jj.cars[i].length : ((i === 0 || i === n - 1) ? (jj.car_length_m || 20) : (jj.middle_car_length_m || jj.car_length_m || 20)));
     let z = 0, prevR = 0; const cars = [];
     for (let i = 0; i < n; i++) {
       const L = lenOf(i);

@@ -13339,7 +13339,7 @@ const M3D = (() => {
     const isTailPart = nm => /tail|rear\s*light|rear-light|rearlight/i.test(nm || '');
     let progN = 0;
     const progTick = () => { progN++; const el = $('m3dLoadTx'); if (el && $('m3dLoad').style.display !== 'none') el.textContent = (T().m3dLoadT || 'Loading…') + ' ' + progN + '/' + n; };
-    const lenOf = i => (i === 0 || i === n - 1) ? (consist.car_length_m || 20) : (consist.middle_car_length_m || consist.car_length_m || 20);
+    const lenOf = i => (typeof cars[i].length === 'number' ? cars[i].length : ((i === 0 || i === n - 1) ? (consist.car_length_m || 20) : (consist.middle_car_length_m || consist.car_length_m || 20)));
     /* 每节车:主 glb + LED 部件 glb 并行 */
     /* 鼻端方向检测:沿长轴切 12 片统计最大半宽,收窄端=鼻端(车头斜面/流线型截面变小)。
        各车型导出时鼻端朝向不一(E5 朝+z、N700S 朝-z),据此对首/尾车自动补翻转让鼻端朝外:

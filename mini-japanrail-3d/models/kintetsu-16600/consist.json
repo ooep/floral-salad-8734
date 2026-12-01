@@ -2,11 +2,19 @@
   "cars": [
     {
       "length_m": 20.8,
-      "model": "car1.glb"
+      "model": "car1.glb",
+      "couple": [
+        0.063062,
+        20.863062
+      ]
     },
     {
       "length_m": 20.5,
-      "model": "car2.glb"
+      "model": "car2.glb",
+      "couple": [
+        0.062341,
+        20.562342
+      ]
     }
   ],
   "car_length_m": 20.8,

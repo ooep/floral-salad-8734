@@ -5,27 +5,33 @@
   "cars": [
     {
       "model": "car1.glb",
-      "length": 21.6
+      "length": 21.6,
+      "couple": [0.05, 21.65]
     },
     {
       "model": "car2.glb",
-      "length": 20.2
+      "length": 20.2,
+      "couple": [0.05, 20.2761]
     },
     {
       "model": "car4.glb",
-      "length": 20.2
+      "length": 20.2,
+      "couple": [0.05, 20.2761]
     },
     {
       "model": "car5.glb",
-      "length": 20.2
+      "length": 20.2,
+      "couple": [0.05, 20.2761]
     },
     {
       "model": "car6.glb",
-      "length": 20.2
+      "length": 20.2,
+      "couple": [0.05, 20.2761]
     },
     {
       "model": "car3.glb",
-      "length": 21.6
+      "length": 21.6,
+      "couple": [0.05, 21.6761]
     }
   ]
 }

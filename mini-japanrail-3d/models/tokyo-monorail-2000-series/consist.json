@@ -1,0 +1,31 @@
+{
+  "name": "東京モノレール2000形",
+  "car_length_m": [
+    16.4,
+    15.2,
+    15.2,
+    15.2,
+    15.2,
+    16.4
+  ],
+  "cars": [
+    {
+      "model": "car1.glb"
+    },
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car3.glb"
+    },
+    {
+      "model": "car4.glb"
+    },
+    {
+      "model": "car5.glb"
+    },
+    {
+      "model": "car6.glb"
+    }
+  ]
+}

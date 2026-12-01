@@ -4,13 +4,25 @@
   "middle_car_length_m": 20.0,
   "cars": [
     {
-      "model": "car1.glb"
+      "model": "car1.glb",
+      "couple": [
+        0.063064,
+        20.263064
+      ]
     },
     {
-      "model": "car2.glb"
+      "model": "car2.glb",
+      "couple": [
+        0.063065,
+        20.063065
+      ]
     },
     {
-      "model": "car3.glb"
+      "model": "car3.glb",
+      "couple": [
+        0.063064,
+        20.263064
+      ]
     }
   ]
 }

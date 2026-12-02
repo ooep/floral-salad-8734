@@ -5,6 +5,7 @@
  "cars": [
   {
    "model": "car1.glb",
+   "flip": true,
    "couple": [27.413025, 0.050024]
   },
   {
@@ -25,6 +26,7 @@
   },
   {
    "model": "car6.glb",
+   "flip": true,
    "couple": [27.400024, 0.063024]
   }
  ]

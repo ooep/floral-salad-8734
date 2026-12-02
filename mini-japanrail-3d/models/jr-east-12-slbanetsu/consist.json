@@ -1,0 +1,16 @@
+{
+  "name": "12系「SLばんえつ物語」",
+  "car_length_m": 21.3,
+  "middle_car_length_m": 21.3,
+  "cars": [
+    {
+      "model": "car3.glb"
+    },
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

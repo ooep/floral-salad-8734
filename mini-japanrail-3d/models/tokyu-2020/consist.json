@@ -11,6 +11,55 @@
       ]
     },
     {
+      "model": "car3.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car3.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car3.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
       "model": "car2.glb",
       "couple": [
         0.05,
@@ -18,10 +67,11 @@
       ]
     },
     {
-      "model": "car3.glb",
+      "model": "car1.glb",
+      "flip": true,
       "couple": [
-        0.05,
-        20.0747
+        0.0542,
+        20.533
       ]
     }
   ]

@@ -1,0 +1,13 @@
+{
+  "name": "江ノ島電鉄1200形",
+  "car_length_m": 12.7,
+  "middle_car_length_m": 12.7,
+  "cars": [
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "阪堺電気軌道1101形",
+  "car_length_m": 5.25,
+  "middle_car_length_m": 5.0,
+  "cars": [
+    {
+      "model": "car3.glb"
+    },
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

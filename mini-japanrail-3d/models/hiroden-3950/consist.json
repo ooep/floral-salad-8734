@@ -1,0 +1,31 @@
+{
+  "name": "広島電鉄3950形「Green Liner」",
+  "car_length_m": 9.89,
+  "middle_car_length_m": 7.59,
+  "cars": [
+    {
+      "model": "car3.glb",
+      "length": 9.89,
+      "couple": [
+        0.063166,
+        9.953097
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "length": 7.59,
+      "couple": [
+        0.063216,
+        7.653128
+      ]
+    },
+    {
+      "model": "car1.glb",
+      "length": 9.89,
+      "couple": [
+        0.063166,
+        9.953097
+      ]
+    }
+  ]
+}

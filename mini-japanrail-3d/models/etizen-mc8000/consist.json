@@ -1,0 +1,13 @@
+{
+  "name": "MC8000形 恐竜列車（2両）",
+  "car_length_m": 17.84,
+  "middle_car_length_m": 17.84,
+  "cars": [
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

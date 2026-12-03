@@ -1,0 +1,13 @@
+{
+  "name": "14系「SL冬の湿原号」たんちょうカー",
+  "car_length_m": 21.3,
+  "middle_car_length_m": 21.3,
+  "cars": [
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

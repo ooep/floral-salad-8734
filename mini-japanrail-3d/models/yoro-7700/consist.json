@@ -1,0 +1,13 @@
+{
+  "name": "養老鉄道7700系（緑帯・2両編成）",
+  "car_length_m": 18.0,
+  "middle_car_length_m": 18.0,
+  "cars": [
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

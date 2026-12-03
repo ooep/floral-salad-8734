@@ -1,0 +1,13 @@
+{
+  "name": "叡山電鉄700系",
+  "car_length_m": 15.2,
+  "middle_car_length_m": 15.2,
+  "cars": [
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

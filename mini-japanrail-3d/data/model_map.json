@@ -53,7 +53,10 @@
   "MuSKY": "/models/meitetsu-2000-series/consist.json",
   "さくら": "/models/tf2-n700-8000-8car/consist.json",
   "みずほ": "/models/tf2-n700-8000-8car/consist.json",
-  "つばめ": "/models/tf2-n700-8000-8car/consist.json"
+  "つばめ": "/models/tf2-n700-8000-8car/consist.json",
+  "すまた": "/models/oigawa-e31/consist.json",
+  "かわかぜ": "/models/oigawa-e31/consist.json",
+  "奥大井": "/models/oigawa-e31/consist.json"
  },
  "lines": {
   "浅草線": "/models/toei-5300-series/consist.json",
@@ -213,7 +216,6 @@
   "千日前線": "/models/om25000/consist.json",
   "堺筋線": "/models/om66r/consist.json",
   "今里筋線": "/models/osaka-metro-80-series/consist.json",
-  "大井川鐵道": "/models/osaka-metro-80-series/consist.json",
   "千葉都市モノレール2号線": "/models/urban-flyer-2cars/consist.json",
   "江ノ島電鉄線": "/models/enoden-1000/consist.json",
   "富士急行線": "/models/jr-east-series-e233-0/consist.json",
@@ -655,7 +657,6 @@
   "豊田線": "/models/meitetsu-100/consist.json",
   "京成松戸線": "/models/keisei-8800/consist.json",
   "篠ノ井線": "/models/jr-tokai-383/consist.json",
-  "大井川鐵道線": "/models/oigawa-21000/consist.json",
   "参宮線": "/models/jr-tokai-kiha75/consist.json",
   "相鉄線": "/models/sotetsu-10000/consist.json",
   "京阪鴨東線": "/models/keihan-9000/consist.json",

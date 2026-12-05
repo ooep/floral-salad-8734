@@ -1,16 +1,1 @@
-{
-  "name": "14系「みやび」",
-  "car_length_m": 21.3,
-  "middle_car_length_m": 21.3,
-  "cars": [
-    {
-      "model": "car3.glb"
-    },
-    {
-      "model": "car2.glb"
-    },
-    {
-      "model": "car1.glb"
-    }
-  ]
-}
+{"car_length_m":21.3,"cars":[{"model":"car4.glb"},{"model":"car2.glb"},{"model":"car3.glb"},{"model":"car1.glb"}],"middle_car_length_m":21.3,"name":"14系「みやび」"}

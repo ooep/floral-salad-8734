@@ -680,7 +680,8 @@
   "アストラムライン": "/models/astram-7000/consist.json",
   "嵯峨野観光線": "/models/sagano-de10/consist.json",
   "福岡市営地下鉄空港線": "/models/hukuokasub-2000/consist.json",
-  "高野線": "/models/nankai-31000/consist.json"
+  "高野線": "/models/nankai-31000/consist.json",
+  "大井川鐵道井川線": "/models/jnr-dd20-1/consist.json"
  },
  "rules": [
   {

@@ -1,0 +1,39 @@
+{
+  "name": "JR西日本 700系7000番台「ひかりレールスター」",
+  "car_length_m": 27.35,
+  "middle_car_length_m": 25.0,
+  "cars": [
+    {
+      "model": "car1.glb",
+      "couple": [0.063048, 27.413048]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [0.063052, 25.063052]
+    },
+    {
+      "model": "car3.glb",
+      "couple": [0.063052, 25.063052]
+    },
+    {
+      "model": "car4.glb",
+      "couple": [0.063052, 25.063052]
+    },
+    {
+      "model": "car5.glb",
+      "couple": [0.063052, 25.063052]
+    },
+    {
+      "model": "car6.glb",
+      "couple": [0.063052, 25.063052]
+    },
+    {
+      "model": "car7.glb",
+      "couple": [0.063052, 25.063052]
+    },
+    {
+      "model": "car8.glb",
+      "couple": [0.063048, 27.413048]
+    }
+  ]
+}

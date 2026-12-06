@@ -1,0 +1,10 @@
+{
+  "name": "広島電鉄750形",
+  "car_length_m": 13.7,
+  "middle_car_length_m": 13.7,
+  "cars": [
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

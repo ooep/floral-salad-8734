@@ -1,0 +1,31 @@
+{
+  "cars": [
+    {
+      "length_m": 18.4,
+      "model": "car1.glb",
+      "couple": [
+        0.063071,
+        18.463071
+      ]
+    },
+    {
+      "length_m": 18.2,
+      "model": "car2.glb",
+      "couple": [
+        0.063071,
+        18.263071
+      ]
+    },
+    {
+      "length_m": 18.2,
+      "model": "car3.glb",
+      "couple": [
+        0.062527,
+        18.262527
+      ]
+    }
+  ],
+  "car_length_m": 18.4,
+  "middle_car_length_m": 18.2,
+  "gap_m": 0.3
+}

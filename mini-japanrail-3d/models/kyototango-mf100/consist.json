@@ -1,0 +1,10 @@
+{
+  "name": "京都丹後鉄道 MF100形",
+  "car_length_m": 16.5,
+  "middle_car_length_m": 16.5,
+  "cars": [
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

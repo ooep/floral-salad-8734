@@ -1,0 +1,35 @@
+{
+  "name": "多摩都市モノレール1000系 白塗装",
+  "car_length_m": 15.5,
+  "middle_car_length_m": 14.6,
+  "cars": [
+    {
+      "model": "car1.glb",
+      "couple": [
+        0.063084,
+        15.563083
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [
+        0.063089,
+        14.663089
+      ]
+    },
+    {
+      "model": "car3.glb",
+      "couple": [
+        0.063089,
+        14.663089
+      ]
+    },
+    {
+      "model": "car4.glb",
+      "couple": [
+        0.063084,
+        15.563083
+      ]
+    }
+  ]
+}

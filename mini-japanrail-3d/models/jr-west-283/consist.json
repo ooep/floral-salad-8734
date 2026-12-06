@@ -1,0 +1,31 @@
+{
+  "name": "JR西日本283系",
+  "car_length_m": 22.141,
+  "middle_car_length_m": 21.209,
+  "cars": [
+    {
+      "model": "car1.glb",
+      "couple": [0.05, 22.190938]
+    },
+    {
+      "model": "car5.glb",
+      "couple": [0.049999, 21.258686]
+    },
+    {
+      "model": "car4.glb",
+      "couple": [0.050004, 21.260692]
+    },
+    {
+      "model": "car3.glb",
+      "couple": [0.050004, 21.260692]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [0.049999, 21.258686]
+    },
+    {
+      "model": "car6.glb",
+      "couple": [0.047899, 21.258587]
+    }
+  ]
+}

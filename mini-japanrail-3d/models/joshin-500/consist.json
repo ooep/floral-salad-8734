@@ -1,0 +1,13 @@
+{
+  "name": "上信電鉄500形 第1編成（クモハ501＋クモハ502）",
+  "car_length_m": 19.56,
+  "middle_car_length_m": 19.56,
+  "cars": [
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

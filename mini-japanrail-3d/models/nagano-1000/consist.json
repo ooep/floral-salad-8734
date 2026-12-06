@@ -1,0 +1,19 @@
+{
+  "name": "長野電鉄1000系「ゆけむり」",
+  "car_length_m": 16.39,
+  "middle_car_length_m": 12.5,
+  "cars": [
+    {
+      "model": "car4.glb"
+    },
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car3.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

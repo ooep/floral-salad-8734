@@ -1,0 +1,10 @@
+{
+  "name": "jnr-dd20-1",
+  "car_length_m": 11.21,
+  "middle_car_length_m": 11.21,
+  "cars": [
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

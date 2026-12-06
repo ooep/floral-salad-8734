@@ -1,0 +1,47 @@
+{
+  "name": "北大阪急行 8000形「ポールスター」",
+  "car_length_m": [
+    18.9,
+    18.7,
+    18.7,
+    18.7,
+    18.7,
+    18.7,
+    18.7,
+    18.7,
+    18.7,
+    18.9
+  ],
+  "cars": [
+    {
+      "model": "car10.glb"
+    },
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car3.glb"
+    },
+    {
+      "model": "car4.glb"
+    },
+    {
+      "model": "car5.glb"
+    },
+    {
+      "model": "car6.glb"
+    },
+    {
+      "model": "car7.glb"
+    },
+    {
+      "model": "car8.glb"
+    },
+    {
+      "model": "car9.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

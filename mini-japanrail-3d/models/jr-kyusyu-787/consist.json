@@ -1,0 +1,23 @@
+{
+  "name": "JR九州787系",
+  "car_length_m": 21.62,
+  "middle_car_length_m": 20.5,
+  "cars": [
+    {
+      "model": "car1.glb",
+      "couple": [0.06306, 21.68306]
+    },
+    {
+      "model": "car3.glb",
+      "couple": [0.063063, 20.563064]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [0.063063, 20.563064]
+    },
+    {
+      "model": "car4.glb",
+      "couple": [21.68306, 0.06306]
+    }
+  ]
+}

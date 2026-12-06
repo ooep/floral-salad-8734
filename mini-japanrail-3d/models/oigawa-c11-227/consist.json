@@ -1,0 +1,10 @@
+{
+  "name": "大井川鐵道C11形227号機「SLくん」",
+  "car_length_m": 12.65,
+  "middle_car_length_m": 12.65,
+  "cars": [
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

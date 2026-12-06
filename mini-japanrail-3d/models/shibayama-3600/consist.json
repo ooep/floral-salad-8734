@@ -1,0 +1,19 @@
+{
+  "name": "芝山鉄道3600形",
+  "car_length_m": 18.0,
+  "middle_car_length_m": 18.0,
+  "cars": [
+    {
+      "model": "car4.glb"
+    },
+    {
+      "model": "car3.glb"
+    },
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

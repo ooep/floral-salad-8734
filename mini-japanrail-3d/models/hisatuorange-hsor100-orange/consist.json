@@ -1,0 +1,14 @@
+{
+  "name": "肥薩おれんじ鉄道HSOR-100形「おれんじ食堂」",
+  "car_length_m": 18.5,
+  "middle_car_length_m": 18.5,
+  "cars": [
+    {
+      "model": "car1.glb"
+    },
+    {
+      "model": "car2.glb"
+    }
+  ],
+  "lines": {}
+}

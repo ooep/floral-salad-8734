@@ -1,0 +1,15 @@
+{
+ "model_id": "jr-kyusyu-kiha147",
+ "car_length_m": 20.0,
+ "cars": [
+  {
+   "id": "car1",
+   "name": "キハ147形",
+   "model": "car1.glb",
+   "length": 20.0,
+   "flip": false
+  }
+ ],
+ "lines": {},
+ "gap": 0.3
+}

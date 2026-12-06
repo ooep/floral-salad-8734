@@ -1,0 +1,10 @@
+{
+  "name": "9200形 標準塗装",
+  "car_length_m": 13.5,
+  "middle_car_length_m": 13.5,
+  "cars": [
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

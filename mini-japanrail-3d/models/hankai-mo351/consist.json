@@ -1,0 +1,19 @@
+{
+  "name": "阪堺電気軌道 モ351形「ファミリーマート」",
+  "car_length_m": 13.31,
+  "middle_car_length_m": 13.31,
+  "cars": [
+    {
+      "model": "car351.glb"
+    },
+    {
+      "model": "car353.glb"
+    },
+    {
+      "model": "car354.glb"
+    },
+    {
+      "model": "car355.glb"
+    }
+  ]
+}

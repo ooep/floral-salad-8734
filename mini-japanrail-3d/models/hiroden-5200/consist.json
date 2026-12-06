@@ -1,0 +1,22 @@
+{
+  "name": "広島電鉄5200形「グリーンムーバーAPEX」",
+  "car_length_m": 5.65,
+  "middle_car_length_m": 7.3,
+  "cars": [
+    {
+      "model": "car1.glb"
+    },
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car3.glb"
+    },
+    {
+      "model": "car4.glb"
+    },
+    {
+      "model": "car5.glb"
+    }
+  ]
+}

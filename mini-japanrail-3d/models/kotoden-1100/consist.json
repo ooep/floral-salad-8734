@@ -1,0 +1,13 @@
+{
+ "name": "ことでん 1100形 1101編成",
+ "car_length_m": 18.0,
+ "middle_car_length_m": 18.0,
+ "cars": [
+  {
+   "model": "car1.glb"
+  },
+  {
+   "model": "car2.glb"
+  }
+ ]
+}

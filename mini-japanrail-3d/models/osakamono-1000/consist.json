@@ -1,0 +1,23 @@
+{
+  "name": "大阪モノレール1000系 後期車",
+  "car_length_m": [
+    15.66,
+    14.33,
+    14.33,
+    15.66
+  ],
+  "cars": [
+    {
+      "model": "car4.glb"
+    },
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car3.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "広島電鉄650形",
+  "car_length_m": 12.38,
+  "middle_car_length_m": 12.38,
+  "cars": [
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

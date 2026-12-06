@@ -1,0 +1,13 @@
+{
+  "name": "モ880形 標準塗装",
+  "car_length_m": 10.3,
+  "middle_car_length_m": 10.3,
+  "cars": [
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

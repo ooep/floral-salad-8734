@@ -1,0 +1,31 @@
+{
+  "name": "舞浜ディズニーリゾートライン100系",
+  "car_length_m": 15.05,
+  "middle_car_length_m": 13.7,
+  "cars": [
+    {
+      "model": "car1.glb",
+      "couple": [0.05, 15.1]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [0.05, 13.7762]
+    },
+    {
+      "model": "car3.glb",
+      "couple": [0.05, 13.7762]
+    },
+    {
+      "model": "car4.glb",
+      "couple": [0.05, 13.7762]
+    },
+    {
+      "model": "car5.glb",
+      "couple": [0.05, 13.7762]
+    },
+    {
+      "model": "car6.glb",
+      "couple": [0.05, 15.1262]
+    }
+  ]
+}

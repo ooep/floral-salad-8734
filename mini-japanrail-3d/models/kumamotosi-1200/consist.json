@@ -1,0 +1,10 @@
+{
+  "cars": [
+    {
+      "length_m": 12.0,
+      "model": "car1.glb"
+    }
+  ],
+  "car_length_m": 12.0,
+  "gap_m": 0.3
+}

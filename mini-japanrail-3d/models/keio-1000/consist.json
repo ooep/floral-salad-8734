@@ -1,0 +1,30 @@
+{
+  "name": "京王1000系",
+  "car_length_m": 19.92,
+  "middle_car_length_m": 19.5,
+  "cars": [
+    {
+      "model": "car1.glb",
+      "couple": [
+        10.22,
+        10.01
+      ]
+    },
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car3.glb"
+    },
+    {
+      "model": "car4.glb"
+    },
+    {
+      "model": "car5.glb",
+      "couple": [
+        10.01,
+        10.22
+      ]
+    }
+  ]
+}

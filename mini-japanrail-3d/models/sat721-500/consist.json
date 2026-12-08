@@ -4,11 +4,11 @@
  "cars": [
   {
    "model": "sat721-1.glb",
-   "flip": true
+   "flip": false
   },
   {
    "model": "sat721-1.glb",
-   "flip": false
+   "flip": true
   }
  ]
 }

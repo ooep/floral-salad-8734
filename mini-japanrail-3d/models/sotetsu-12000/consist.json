@@ -1,0 +1,78 @@
+{
+  "name": "相鉄12000系",
+  "car_length_m": 20,
+  "middle_car_length_m": 19.35,
+  "gap_m": 0.3,
+  "cars": [
+    {
+      "model": "car1.glb",
+      "couple": [
+        0.05,
+        20.05
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [
+        0.05,
+        19.4
+      ]
+    },
+    {
+      "model": "car3.glb",
+      "couple": [
+        0.05,
+        19.4
+      ]
+    },
+    {
+      "model": "car4.glb",
+      "couple": [
+        0.05,
+        19.4
+      ]
+    },
+    {
+      "model": "car5.glb",
+      "couple": [
+        0.05,
+        19.4
+      ]
+    },
+    {
+      "model": "car6.glb",
+      "couple": [
+        0.05,
+        19.4
+      ]
+    },
+    {
+      "model": "car7.glb",
+      "couple": [
+        0.05,
+        19.4
+      ]
+    },
+    {
+      "model": "car8.glb",
+      "couple": [
+        0.05,
+        19.4
+      ]
+    },
+    {
+      "model": "car9.glb",
+      "couple": [
+        0.05,
+        20.0801
+      ]
+    },
+    {
+      "model": "car10.glb",
+      "couple": [
+        0.05,
+        19.3991
+      ]
+    }
+  ]
+}

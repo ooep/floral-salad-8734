@@ -1,0 +1,13 @@
+{
+  "name": "高松琴平電気鉄道1070形",
+  "car_length_m": 18.8,
+  "middle_car_length_m": 18.8,
+  "cars": [
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

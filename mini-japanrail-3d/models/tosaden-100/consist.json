@@ -1,0 +1,31 @@
+{
+  "name": "とさでん交通100形「ハートラム」",
+  "car_length_m": 6.59,
+  "middle_car_length_m": 3.18,
+  "cars": [
+    {
+      "model": "car3.glb",
+      "length": 6.59,
+      "couple": [
+        0.063148,
+        6.653247
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "length": 3.18,
+      "couple": [
+        0.063414,
+        3.243404
+      ]
+    },
+    {
+      "model": "car1.glb",
+      "length": 6.59,
+      "couple": [
+        0.063148,
+        6.653247
+      ]
+    }
+  ]
+}

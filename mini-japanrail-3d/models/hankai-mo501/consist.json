@@ -1,0 +1,22 @@
+{
+  "name": "阪堺電気軌道 モ501形「標準塗装」",
+  "car_length_m": 13.31,
+  "middle_car_length_m": 13.31,
+  "cars": [
+    {
+      "model": "car501.glb"
+    },
+    {
+      "model": "car502.glb"
+    },
+    {
+      "model": "car503.glb"
+    },
+    {
+      "model": "car504.glb"
+    },
+    {
+      "model": "car505.glb"
+    }
+  ]
+}

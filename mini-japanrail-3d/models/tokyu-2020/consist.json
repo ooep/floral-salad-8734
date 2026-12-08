@@ -1,0 +1,78 @@
+{
+  "name": "東急2020系",
+  "car_length_m": 20.47,
+  "middle_car_length_m": 20,
+  "cars": [
+    {
+      "model": "car1.glb",
+      "couple": [
+        0.05,
+        20.52
+      ]
+    },
+    {
+      "model": "car3.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car3.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car3.glb",
+      "couple": [
+        0.05,
+        20.0761
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [
+        0.05,
+        20.0542
+      ]
+    },
+    {
+      "model": "car1.glb",
+      "flip": true,
+      "couple": [
+        0.0542,
+        20.533
+      ]
+    }
+  ]
+}

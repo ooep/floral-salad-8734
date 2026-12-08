@@ -1,0 +1,13 @@
+{
+  "name": "関東鉄道キハ2300形",
+  "car_length_m": 20.0,
+  "middle_car_length_m": 20.0,
+  "cars": [
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

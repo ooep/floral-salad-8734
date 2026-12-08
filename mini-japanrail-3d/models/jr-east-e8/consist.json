@@ -1,0 +1,23 @@
+{
+  "name": "E8系「つばさ」",
+  "car_length_m": 23.075,
+  "middle_car_length_m": 20.5,
+  "cars": [
+    {
+      "model": "car1.glb",
+      "couple": [0.063056, 23.138056]
+    },
+    {
+      "model": "car3.glb",
+      "couple": [0.063063, 20.563064]
+    },
+    {
+      "model": "car2.glb",
+      "couple": [0.063063, 20.563064]
+    },
+    {
+      "model": "car4.glb",
+      "couple": [0.063056, 23.138056]
+    }
+  ]
+}

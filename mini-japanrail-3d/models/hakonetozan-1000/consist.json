@@ -1,0 +1,13 @@
+{
+  "name": "1000形 ベルニナ号（B1・2両）",
+  "car_length_m": 14.66,
+  "middle_car_length_m": 14.66,
+  "cars": [
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

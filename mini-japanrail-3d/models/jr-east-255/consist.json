@@ -1,0 +1,31 @@
+{
+  "name": "JR東日本255系「房総ビューエクスプレス」",
+  "car_length_m": 21,
+  "middle_car_length_m": 20.5,
+  "cars": [
+    {
+      "model": "car3.glb",
+      "length": 21,
+      "couple": [
+        0.05,
+        21.05
+      ]
+    },
+    {
+      "model": "car1.glb",
+      "length": 20.5,
+      "couple": [
+        0.05,
+        20.5761
+      ]
+    },
+    {
+      "model": "car2.glb",
+      "length": 21,
+      "couple": [
+        0.05,
+        21.0761
+      ]
+    }
+  ]
+}

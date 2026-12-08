@@ -1,0 +1,33 @@
+{
+ "name": "JR九州800系「つばめ」U001編成",
+ "car_length_m": 27.35,
+ "middle_car_length_m": 25.0,
+ "cars": [
+  {
+   "model": "car1.glb",
+   "flip": true,
+   "couple": [27.413025, 0.050024]
+  },
+  {
+   "model": "car2.glb",
+   "couple": [25.063052, 0.063052]
+  },
+  {
+   "model": "car3.glb",
+   "couple": [25.063052, 0.063052]
+  },
+  {
+   "model": "car4.glb",
+   "couple": [25.063052, 0.063052]
+  },
+  {
+   "model": "car5.glb",
+   "couple": [25.063052, 0.063052]
+  },
+  {
+   "model": "car6.glb",
+   "flip": true,
+   "couple": [27.400024, 0.063024]
+  }
+ ]
+}

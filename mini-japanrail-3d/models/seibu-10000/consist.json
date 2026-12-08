@@ -1,0 +1,28 @@
+{
+  "name": "西武鉄道10000系「ニューレッドアロー」",
+  "car_length_m": 19.6,
+  "middle_car_length_m": 19.5,
+  "cars": [
+    {
+      "model": "car7.glb"
+    },
+    {
+      "model": "car2.glb"
+    },
+    {
+      "model": "car3.glb"
+    },
+    {
+      "model": "car4.glb"
+    },
+    {
+      "model": "car5.glb"
+    },
+    {
+      "model": "car6.glb"
+    },
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

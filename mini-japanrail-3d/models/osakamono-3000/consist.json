@@ -1,0 +1,27 @@
+{
+  "name": "大阪モノレール3000系",
+  "car_length_m": 15.76,
+  "middle_car_length_m": 14.48,
+  "cars": [
+    {
+      "model": "car1.glb",
+      "length": 15.76,
+      "couple": [0.05, 15.81]
+    },
+    {
+      "model": "car2.glb",
+      "length": 14.48,
+      "couple": [0.05, 14.5608]
+    },
+    {
+      "model": "car3.glb",
+      "length": 14.48,
+      "couple": [0.05, 14.5608]
+    },
+    {
+      "model": "car4.glb",
+      "length": 15.76,
+      "couple": [0.05, 15.8408]
+    }
+  ]
+}

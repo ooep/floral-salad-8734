@@ -1,0 +1,10 @@
+{
+  "name": "函館市電2000形",
+  "car_length_m": 12.32,
+  "middle_car_length_m": 12.32,
+  "cars": [
+    {
+      "model": "car1.glb"
+    }
+  ]
+}

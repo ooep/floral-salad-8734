@@ -1,0 +1,10 @@
+{
+  "name": "えちぜん鉄道MC5001形",
+  "car_length_m": 20.02,
+  "middle_car_length_m": 20.02,
+  "cars": [
+    {
+      "model": "car1.glb"
+    }
+  ]
+}
